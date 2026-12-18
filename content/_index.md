@@ -16,6 +16,7 @@ sections:
     content:
       title: News
       text: |-
+            * We got two papers accepted at CHIIR 2027: "Relevant but Out of Reach: What Evaluation Misses in Conversational Recommendation" (with Michael Müller and Amir Reza Mohammadi) and "A Perspective on the Co-evolution of Recommender Algorithms, User Preference Proxies, and Evaluation" (with Alan Said and Christine Bauer) [12/26].  
             * I was just selected as an ELLIS Scholar [10/26].  
             * A few new publications are out! Our latest work appeared at CLEF/PAN 2026 and ACM RecSys 2026, as well as in TISMIR [10/26].  
             * "Measuring What Matters: Consistency and Compactness in Evaluation of Counterfactual Explanations" just appeared in ACM TORS (Just Accepted) [09/2026].  
